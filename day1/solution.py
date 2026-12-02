@@ -1,7 +1,6 @@
 from pathlib import Path
 from collections import Counter
 
-# Switch to "input.txt" once the example gives 186276
 filename = "input.txt"
 
 path = Path(__file__).parent / filename
